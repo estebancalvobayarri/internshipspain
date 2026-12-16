@@ -252,7 +252,7 @@ def footer_html():
     </section>
     <section class="f-map" aria-label="Map">
       <div class="map-consent" data-map-src="{MAP_SRC}">
-        <span>Para la correcta visualización, debe aceptar las cookies.</span>
+        <span>To display the map, please accept cookies.</span>
         <button type="button" data-accept-cookies>Accept and show the map</button>
       </div>
       <a class="f-logo" href="/" aria-label="Internship Spain - Home"><img src="/assets/img/logo-blanco.png" alt="Internship Spain" width="120" height="122" loading="lazy"></a>
