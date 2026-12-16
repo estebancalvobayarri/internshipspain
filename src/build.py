@@ -255,11 +255,11 @@ def footer_html():
         <span>Para la correcta visualización, debe aceptar las cookies.</span>
         <button type="button" data-accept-cookies>Accept and show the map</button>
       </div>
-      <p class="f-credit"><a href="https://ecwebdesign.es/" target="_blank" rel="noopener">Web design by <img src="/assets/img/ecwebdesign.png" alt="EC Web Design" width="94" height="12" loading="lazy"></a></p>
+      <a class="f-logo" href="/" aria-label="Internship Spain - Home"><img src="/assets/img/logo-blanco.png" alt="Internship Spain" width="120" height="122" loading="lazy"></a>
     </section>
   </div>
 </footer>
-<div class="socket"><div class="container"></div></div>
+<div class="socket"><div class="container"><span>© Copyright {datetime.date.today().year} - Internship Spain · Move Abroad Experience S.L.</span><a class="f-credit" href="https://ecwebdesign.es/" target="_blank" rel="noopener"><img src="/assets/img/ecwebdesign.png" alt="Web design: EC Web Design" width="94" height="12"></a></div></div>
 <a class="to-top" href="#top" aria-label="Back to top">{icon("up")}</a>
 <button class="cookie-lock" type="button" aria-label="Cookie settings">{icon("lock")}</button>
 <div class="cookie-bar" role="dialog" aria-label="Cookie notice">
