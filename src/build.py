@@ -361,8 +361,10 @@ def page_html(meta, content):
 {modified}<meta property="og:image" content="{og_image}">
 <meta name="twitter:card" content="summary_large_image">
 {reading}<meta name="theme-color" content="#104844">
-<link rel="icon" href="{FAVICON}" type="image/png">
-<link rel="apple-touch-icon" href="{FAVICON}">
+<link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="shortcut icon" href="{FAVICON}" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/assets/css/style.css?v={BUILD_VERSION}">
 <script type="application/ld+json">{jsonld(meta, url)}</script>
 </head>
